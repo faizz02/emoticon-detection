@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Detection</title>
+    <script src="{{ url_for('static', filename='mywebscript.js') }}"></script>
+</head>
+<body>
+    <h1>Emotion Detection Application</h1>
+
+    <input type="text" id="textToAnalyze" placeholder="Enter text here">
+    <button onclick="RunSentimentAnalysis()">Analyze</button>
+
+    <p id="system_response"></p>
+</body>
+</html>
